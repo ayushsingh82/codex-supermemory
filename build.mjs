@@ -60,6 +60,7 @@ const libraryEntries = [
   { in: "src/services/context.ts", out: "dist/services/context.js" },
   { in: "src/services/tracker.ts", out: "dist/services/tracker.js" },
   { in: "src/services/session-capture.ts", out: "dist/services/session-capture.js" },
+  { in: "src/services/transcript.ts", out: "dist/services/transcript.js" },
 ];
 
 await Promise.all(
